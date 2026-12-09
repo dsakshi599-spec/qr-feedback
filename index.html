@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FeedSmart</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>FeedSmart</b></header><main class="two">
+<section><h1>Hear the complaint before the customer disappears.</h1><p>Put a QR card on your counter. Customers rate you in seconds, with no sign-up. You see what to fix.</p>
+<div class="stand"><h2>How was your visit?</h2><p style="font-size:2.4rem;margin:0">★★★★★</p><p>Scan and tell us</p></div></section>
+<section class="box"><button id="tIn">Log in</button> <button id="tUp" class="alt">Register shop</button>
+<form id="f"><div id="reg" hidden><input name="shop_name" placeholder="Shop name" maxlength="80"><input name="owner_name" placeholder="Owner name" maxlength="80"><input name="phone" placeholder="Phone (10 digits)" pattern="[0-9]{10}"><select name="category"><option>Grocery</option><option>Clothing</option><option>Restaurant / Cafe</option><option>Electronics</option><option>Salon</option><option>Stationery</option><option>Other</option></select><textarea name="address" placeholder="Shop address" maxlength="300"></textarea></div>
+<input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password (8+ characters)" minlength="8" required>
+<button id="go">Log in</button> <button type="button" id="forgot" class="alt">Forgot password</button></form><p id="msg" role="status"></p></section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="config.js"></script><script src="logic.js"></script><script src="auth.js"></script></body></html>

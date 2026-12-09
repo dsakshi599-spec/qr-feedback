@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap');
+:root{--ink:#1d2a5b;--sun:#ffb000;--bg:#eef0f8;--card:#fff;--ok:#17855a;--bad:#c4392f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+[hidden]{display:none!important}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:.2em 0}
+header{background:var(--ink);color:#fff;padding:14px 20px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}header b{margin-right:auto;font-size:1.3rem}
+main{max-width:1000px;margin:auto;padding:20px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;align-items:start}
+.box{background:var(--card);border-radius:14px;padding:20px;margin-bottom:16px;overflow-x:auto}
+input,select,textarea,button{font:inherit;padding:11px;border-radius:8px;border:1px solid #b9c0da;width:100%;margin:5px 0}
+button{background:var(--sun);color:var(--ink);border:0;font-weight:700;cursor:pointer;width:auto;padding:10px 18px}button.alt{background:#dfe3f3}button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}.kpis .box{margin:0}.kpis strong{display:block;font-size:2rem}
+.bar{display:grid;grid-template-columns:140px 1fr 40px;gap:8px;align-items:center}.bar i{display:block;height:12px;background:var(--sun);border-radius:6px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px;border-bottom:1px solid #e3e6f2;vertical-align:top}tr.low td:first-child{border-left:5px solid var(--bad)}
+.stand{background:var(--sun);border:10px solid var(--ink);border-radius:24px 24px 6px 6px;padding:24px;text-align:center;max-width:340px;margin:auto}
+.stand svg{width:100%;height:auto;background:#fff;border-radius:10px}.stand h2{margin:0 0 12px}
+.stars{display:flex;gap:4px;justify-content:center}.stars button{background:none;font-size:2.6rem;padding:0 4px;color:#c3c8dc}.stars button.on{color:var(--sun)}
+#msg{min-height:1.5em;color:var(--bad);font-weight:700}
+@media print{header,.noprint{display:none!important}body{background:#fff}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}

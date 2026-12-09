@@ -1,0 +1,10 @@
+const a=require('assert'),L=require('./logic.js');
+const r=(rating,category='Pricing')=>({rating,category});
+const s=L.stats([r(5),r(4),r(3),r(2),r(5)]);
+a.strictEqual(s.avg,3.8);a.deepStrictEqual([s.pos,s.neu,s.neg],[3,1,1]);a.strictEqual(s.top,'Pricing');
+a.strictEqual(L.stats([]).avg,0);a.strictEqual(L.stats([]).top,null);
+a.strictEqual(L.stats([r(1,'Pricing'),r(1,'Other')]).top,'Pricing, Other');
+a.strictEqual(L.prevMonth('2026-01'),'2025-12');
+a.ok(!L.esc('<img onerror=1>').includes('<'));
+a.strictEqual(L.csvCell('=1+1'),'"\'=1+1"');
+console.log('logic tests passed');

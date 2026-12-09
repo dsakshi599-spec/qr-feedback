@@ -1,6 +1,6 @@
 # FeedSmart: QR feedback for small shops
 Setup
-1. Create a Supabase project. SQL Editor: run schema.sql once.
+1. Create a Supabase project. SQL Editor: run schema.sql (safe to run again).
 2. Put your Project URL and anon key in config.js.
 3. Push all files to the GitHub repo root, import into Vercel (preset: Other, no build).
 4. Supabase > Authentication > URL Configuration: set Site URL to your Vercel URL and add https://YOUR-APP.vercel.app/** to Redirect URLs.

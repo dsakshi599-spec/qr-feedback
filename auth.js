@@ -11,3 +11,5 @@ f.onsubmit=async e=>{e.preventDefault();$('go').disabled=true;
 $('forgot').onclick=async()=>{const email=f.email.value;if(!email)return $('msg').textContent='Enter your email first.';
   const{error}=await db.auth.resetPasswordForEmail(email,{redirectTo:location.origin+'/index.html'});$('msg').textContent=error?error.message:'Reset link sent.'};
 db.auth.onAuthStateChange(async ev=>{if(ev==='PASSWORD_RECOVERY'){const password=prompt('New password (8+ characters)');if(password)setTimeout(async()=>{const{error}=await db.auth.updateUser({password});$('msg').textContent=error?error.message:'Password changed.'})}});
+
+db.auth.getSession().then(({data})=>{if(data.session&&!location.hash.includes('type=recovery'))location.replace('dashboard.html')});

@@ -45,3 +45,5 @@ begin
   return new;
 end $$;
 create trigger qr_on_signup after insert on auth.users for each row execute function public.qr_new_user();
+grant execute on function public.qr_shop_name(text), public.qr_submit(text,int,text,text) to anon, authenticated;
+revoke execute on function public.qr_new_user() from public, anon, authenticated;
